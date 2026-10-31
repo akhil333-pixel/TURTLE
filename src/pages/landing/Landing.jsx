@@ -11,8 +11,8 @@ const Landing = () => {
     <div className='w-screen h-screen bg-gradient-to-b from-zinc-800 to-zinc-950 '>
       <Navbar></Navbar>
       <div className='w-full h-100  flex justify-center items-center'>
-        <h1 className='font-bold text-[130px] font-[var(--primary-font)] absolute top-48'>TURTLE</h1>
-        <div className='flex flex-raw justify-between w-100 font-light absolute bottom-54 p-2 gap-3'>
+        <h1 className='font-bold text-7xl lg:text-[130px] font-[var(--primary-font)] absolute top-48'>TURTLE</h1>
+        <div className='flex flex-raw justify-between w-80 absolute top-80  lg:w-100 font-light lg:absolute lg:bottom-54 lg:p-2 lg:gap-3'>
           <h2>LEARN TOGETHER</h2>
           <h2>GROW TOGETHER</h2>
           <h2>BUILD TOGETHER</h2>
